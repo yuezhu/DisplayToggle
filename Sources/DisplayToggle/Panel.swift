@@ -3,14 +3,14 @@ import DisplayToggleCore
 import ServiceManagement
 import SwiftUI
 
-/// What the panel shows. Every value is re-read from the controller and `SMAppService` after each
+/// What the Panel shows. Every value is re-read from the controller and `SMAppService` after each
 /// action, never taken from what was requested.
 @MainActor
 @Observable
 final class PanelModel {
     private(set) var rows: [DisplayRow] = []
     private(set) var launchAtLogin = false
-    /// The panel's identity; bumping it rebuilds every view from the model. Done when the panel
+    /// The Panel's identity; bumping it rebuilds every view from the model. Done when the Panel
     /// closes, so no hover highlight survives to the next open, and when a switch didn't end up
     /// where the user put it: @Observable skips notifying for an equal value, so re-reading an
     /// unchanged state would redraw nothing and leave the switch in the clicked position.
@@ -67,7 +67,7 @@ final class PanelModel {
     private func refreshRows() { rows = controller.rows }
 }
 
-/// Control Center–style panel, laid out like the Wi-Fi and Bluetooth menus.
+/// Control Center–style Panel, laid out like the Wi-Fi and Bluetooth menus.
 struct PanelView: View {
     static let lockedText = "Can't disable the last active display"
 
@@ -203,8 +203,8 @@ private final class HoverState: ObservableObject {
     @Published var isOn = false
 }
 
-/// Reports when the window hosting it becomes or stops being key, i.e. when the panel opens
-/// or closes. Only the panel's own window counts, not any other window in the app.
+/// Reports when the window hosting it becomes or stops being key, i.e. when the Panel opens
+/// or closes. Only the Panel's own window counts, not any other window in the app.
 private struct WindowKeyObserver: NSViewRepresentable {
     let onBecomeKey: () -> Void
     let onResignKey: () -> Void

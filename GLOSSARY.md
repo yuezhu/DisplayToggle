@@ -9,7 +9,7 @@ A screen macOS can show the desktop on, whether built into the Mac or attached t
 _Avoid_: Monitor, screen
 
 **Built-in Display**:
-The panel built into the Mac itself.
+The Display built into the Mac itself.
 _Avoid_: Internal display, laptop screen
 
 **External Display**:
@@ -19,6 +19,12 @@ _Avoid_: Second screen, monitor
 **Main Display**:
 The Display that holds the menu bar and Dock; macOS reassigns it when the current one is disabled.
 _Avoid_: Primary display
+
+## Interface
+
+**Panel**:
+The surface that opens from Display Toggle's menu-bar icon, listing every Display with its switch.
+_Avoid_: Menu, popover, window
 
 ## States
 
